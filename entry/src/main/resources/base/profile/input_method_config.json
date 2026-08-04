@@ -1,0 +1,31 @@
+{
+  "subtypes": [
+    {
+      "id": "voice",
+      "name": "com.example.platformintegrationtest.voice",
+      "label": "$string:subtype_voice",
+      "mode": "lower",
+      "locale": "en-US",
+      "language": "en",
+      "icon": "$media:startIcon"
+    },
+    {
+      "id": "handwriting",
+      "name": "com.example.platformintegrationtest.handwriting",
+      "label": "$string:subtype_handwriting",
+      "mode": "lower",
+      "locale": "en-US",
+      "language": "en",
+      "icon": "$media:startIcon"
+    },
+    {
+      "id": "t9",
+      "name": "com.example.platformintegrationtest.t9",
+      "label": "$string:subtype_t9",
+      "mode": "lower",
+      "locale": "en-US",
+      "language": "en",
+      "icon": "$media:startIcon"
+    }
+  ]
+}

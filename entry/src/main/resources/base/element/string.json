@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "label"
+    },
+    {
+      "name": "ime_label",
+      "value": "Custom Watch IME"
+    },
+    {
+      "name": "ime_desc",
+      "value": "Handwriting-capable input method extension used by the IME integration test."
+    },
+    {
+      "name": "push_label",
+      "value": "Watch Push Handler"
+    },
+    {
+      "name": "push_desc",
+      "value": "Background push message processing extension used by the push integration test."
+    },
+    {
+      "name": "subtype_voice",
+      "value": "Voice"
+    },
+    {
+      "name": "subtype_handwriting",
+      "value": "Handwriting"
+    },
+    {
+      "name": "subtype_t9",
+      "value": "T9"
+    },
+    {
+      "name": "reason_activity_motion",
+      "value": "Used by the User Activity test module to read live walking/running/stationary/driving state via MultimodalAwarenessKit."
+    }
+  ]
+}
